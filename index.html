@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>هدية لأمي الغالية</title>
+<meta name="claude:search" content="هدية عيد ميلاد رقمية بالعربية للأم. تبدأ بقفل رقمي، ثم كيكة بشموع تُطفأ باللمس، ورسالة وبطاقات تذكارية بألوان وردية دافئة.">
+<meta name="description" content="هدية عيد ميلاد رقمية لأمي الغالية.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=El+Messiri:wght@700&family=Tajawal:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff6f5;--blush:#f8d7dd;--rose:#b51c56;--ink:#3d1029;--card:#fff;--on:#fff;--gold:#e8ae58;box-sizing:border-box;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--paper:#2d0c22;--blush:#1c0613;--rose:#f4789f;--ink:#ffeaf0;--card:#3a112d;--on:#2b0718}}
+:root[data-theme=dark]{color-scheme:dark;--paper:#2d0c22;--blush:#1c0613;--rose:#f4789f;--ink:#ffeaf0;--card:#3a112d;--on:#2b0718}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--blush);color:var(--ink);font:400 18px/1.8 Tajawal,Tahoma,sans-serif}
+.gift{height:100%;overflow:auto;display:grid;padding:30px 20px;text-align:center;background:radial-gradient(circle at 50% 35%,var(--paper),var(--blush))}
+.scene{margin:auto;width:min(560px,100%);display:grid;gap:18px;justify-items:center;animation:rise .8s ease both}
+h2{font:700 clamp(1.7rem,6vw,2.6rem)/1.5 'El Messiri',Tajawal,sans-serif}
+.seal{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;border:4px double #3d1029;background:var(--gold);color:#3d1029;font-size:1.8rem;animation:beat 2.4s infinite}
+.btn{border:2px solid var(--rose);border-radius:99px;background:var(--rose);color:var(--on);font:700 1rem Tajawal,sans-serif;padding:11px 30px;cursor:pointer;transition:transform .25s,box-shadow .25s,scale .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px -10px var(--rose)}.ghost{background:none;color:var(--rose)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}[hidden]{display:none}
+.dots{display:flex;gap:14px;direction:ltr}.dots span{width:18px;height:18px;border-radius:50%;border:2px solid var(--rose);transition:.2s}.dots .on{background:var(--rose);transform:scale(1.2)}
+.pad{display:grid;grid-template-columns:repeat(3,72px);gap:12px;direction:ltr}
+.pad button{height:72px;border:0;border-radius:50%;background:var(--card);color:var(--rose);font:700 1.6rem 'El Messiri',serif;cursor:pointer;box-shadow:0 8px 18px -12px var(--rose)}
+.pad button:active{background:var(--rose);color:var(--on)}
+.shake{animation:shake .4s}
+.cake{width:min(360px,100%);filter:drop-shadow(0 18px 18px #3d102933)}
+.candle{cursor:pointer}
+.flame{transform-box:fill-box;transform-origin:bottom;animation:flame .45s infinite alternate}
+.smoke{opacity:0}.out .flame{display:none}.out .smoke{animation:smoke 1.8s ease-out forwards}
+.letter{display:grid;gap:14px;background:var(--card);padding:34px 26px;border-radius:8px;border:1px solid var(--gold);box-shadow:0 30px 50px -30px #3d1029;font:400 1.3rem/2.2 'Aref Ruqaa',serif}
+.letter p{animation:rise .9s ease both}
+.pile{display:flex;flex-wrap:wrap;justify-content:center;direction:ltr}
+.snap{width:165px;margin:-4px;padding:9px 9px 8px;background:#fff;color:#3d1029;box-shadow:0 14px 30px -14px #3d102988;cursor:grab;touch-action:none;user-select:none;rotate:var(--r);translate:var(--x,0) var(--y,0)}
+.snap img,.snap i{display:grid;place-items:center;width:100%;aspect-ratio:1;object-fit:cover;pointer-events:none;font:normal 4rem/1 serif;background:linear-gradient(#f7a9ba,#fbd9c4)}
+.snap figcaption{font:700 1.1rem 'Aref Ruqaa',serif}
+.conf{position:fixed;top:-12px;width:9px;height:14px;pointer-events:none;animation:fall 3s ease-in forwards}
+@keyframes beat{10%{scale:1.12}20%{scale:1}}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}}
+@keyframes shake{25%{translate:-12px}75%{translate:12px}}
+@keyframes flame{to{transform:scale(.88,1.1) rotate(4deg)}}
+@keyframes smoke{from{opacity:.8}to{opacity:0;transform:translateY(-30px)}}
+@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="gift" id="gift" aria-live="polite"></main>
+<script>
+const CODE='2912';
+const PHOTOS=[]; // ضع هنا الصور بصيغة data: URL
+const LETTER=[
+'أمي الغالية كل عام وأنت بخير يا أغلى ما أملك في هذه الحياة أتمنى لك عمرا طويلا مليئا بالصحة والراحة والسعادة ربي يحفظك لي ويبعد عنك كل تعب وحزن ويعوضك عن كل لحظة صعبة عشتها من أجلنا',
+'قد لا أستطيع دائما التعبير عن مدى حبي لك لكن يكفيني أن تعرفي أنك نعمة أحمد الله عليها كل يوم وأن وجودك في حياتي هو أجمل ما أملك',
+'ربي لا يحرمني منك ولا من حنانك ودعواتك وأتمنى أن أراك دائما سعيدة ومرتاحة وأن أكون سببا في فرحتك كما كنت دائما سببا في فرحتي',
+'عيد ميلاد سعيد يا أمي أحبك كثيرا ❤️'];
+
+const box=document.querySelector('#gift');
+let keys=null;
+function h(tag,props={},...kids){const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e}
+const btn=(text,fn,cls='btn')=>h('button',{type:'button',className:cls,textContent:text,onclick:fn});
+const title=t=>h('h2',{textContent:t});
+const show=(...nodes)=>{keys=null;box.replaceChildren(h('div',{className:'scene'},...nodes));box.scrollTop=0};
+const latin=s=>s.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d));
+addEventListener('keydown',e=>keys?.(latin(e.key)));
+
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  for(let i=0;i<80;i++){const c=h('i',{className:'conf'});c.style.cssText=`left:${Math.random()*100}%;background:${['#b51c56','#e8ae58','#f49ab5','#8e2c5a'][i%4]};animation-delay:${Math.random()}s`;document.body.append(c);setTimeout(()=>c.remove(),4200)}
+}
+
+function lock(){
+  let typed='';
+  const dots=h('div',{className:'dots'},...[0,1,2,3].map(()=>h('span')));
+  const note=h('p',{textContent:'ياترى هل يمكنك معرفة كلمة السر'});
+  const paint=()=>[...dots.children].forEach((d,i)=>d.classList.toggle('on',i<typed.length));
+  const press=k=>{
+    if(k==='⌫'||k==='Backspace')typed=typed.slice(0,-1);
+    else if(/^\d$/.test(k)&&typed.length<4)typed+=k;
+    paint();
+    if(typed.length<4)return;
+    if(typed===CODE){keys=null;setTimeout(ask,350);return}
+    typed='';note.textContent='ليست هذه. تلميح: يوم ميلادكِ ثم الشهر';
+    dots.classList.remove('shake');void dots.offsetWidth;dots.classList.add('shake');setTimeout(paint,300);
+  };
+  const pad=h('div',{className:'pad'},...'123456789 0⌫'.split('').map(k=>k===' '?h('span'):btn(k,()=>press(k),'')));
+  show(h('div',{className:'seal',textContent:'♥'}),title('هذا الظرف لأمي العزيزة فقط'),note,dots,pad);
+  keys=press;
+}
+
+function ask(){
+  let size=1;
+  const yes=btn('نعم، أريني!',cake);
+  const later=btn('دعيني أفكّر',()=>{size=Math.min(size+.18,1.6);yes.style.scale=size;later.textContent='لا مجال للتفكير 😄'},'btn ghost');
+  show(title('صنعتُ لكِ شيئاً خاصاً يا أمي'),h('p',{textContent:'هل تريدين أن تعرفي ما هو؟'}),yes,later);
+}
+
+function cakeSVG(){
+  const tier=(y,rx,ry,ht,side,top)=>{
+    const edge=x=>y+ry*Math.sqrt(Math.max(0,1-((x-160)/rx)**2)),w=rx/6;
+    let drip=`M${160-rx} ${y}`,pearls='';
+    for(let i=0;i<12;i++){
+      const a=160-rx+i*w,b=a+w,k=[16,30,12,22][i%4];
+      drip+=`C${a} ${edge(a)+k} ${b} ${edge(b)+k} ${b} ${edge(b)}`;
+      pearls+=`<circle cx="${a+w/2}" cy="${edge(a+w/2)+ht-6}" r="4" fill="#fff3dc"/>`;
+    }
+    return `<path fill="url(#${side})" d="M${160-rx} ${y}v${ht}a${rx} ${ry} 0 0 0 ${rx*2} 0v${-ht}Z"/><path fill="${top}" d="${drip}A${rx} ${ry} 0 0 0 ${160-rx} ${y}Z"/>${pearls}`;
+  };
+  const rose=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><ellipse cx="-13" cy="4" rx="9" ry="5" fill="#7fa284"/><ellipse cx="13" cy="4" rx="9" ry="5" fill="#7fa284"/><circle r="12" fill="#c8336a"/><circle r="8" fill="#e26a93"/><path d="M-3 0a4 4 0 0 1 7-2a5 5 0 0 1-6 7" fill="none" stroke="#ffe1e9" stroke-width="1.8" stroke-linecap="round"/></g>`;
+  const candle=(x,n)=>`<g class="candle" role="button" tabindex="0" aria-label="شمعة ${n}"><rect x="${x-17}" y="40" width="34" height="92" fill="transparent"/><rect x="${x-5}" y="82" width="10" height="48" rx="3" fill="url(#stripe)"/><path d="M${x} 82v-7" stroke="#3d1029" stroke-width="2"/><g class="flame"><circle cx="${x}" cy="65" r="20" fill="url(#glow)"/><path d="M${x} 51C${x+10} 64 ${x+8} 76 ${x} 76S${x-10} 64 ${x} 51Z" fill="#ffac33"/><ellipse cx="${x}" cy="69" rx="3" ry="5" fill="#fff6c2"/></g><path class="smoke" d="M${x} 72q-8-8 0-16t0-16" fill="none" stroke="#a89098" stroke-width="2.5" stroke-linecap="round"/></g>`;
+  const shade=(id,a,b)=>`<linearGradient id="${id}"><stop offset="0" stop-color="${a}"/><stop offset=".45" stop-color="${b}"/><stop offset="1" stop-color="${a}"/></linearGradient>`;
+  return `<svg class="cake" viewBox="0 30 320 296"><defs>${shade('s1','#8e1240','#d9457b')}${shade('s2','#e58ea8','#ffd9e2')}${shade('au','#a8701f','#ffe3a3')}
+  <pattern id="stripe" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#fff"/><rect width="4" height="8" fill="#e8ae58"/></pattern>
+  <radialGradient id="glow"><stop offset="0" stop-color="#ffc85a" stop-opacity=".85"/><stop offset="1" stop-color="#ffc85a" stop-opacity="0"/></radialGradient></defs>
+  <ellipse cx="160" cy="316" rx="62" ry="8" fill="url(#au)"/><path d="M138 278C154 298 146 308 112 315H208C174 308 166 298 182 278Z" fill="url(#au)"/><ellipse cx="160" cy="266" rx="142" ry="21" fill="url(#au)"/><ellipse cx="160" cy="263" rx="132" ry="17" fill="#fff3dc"/>
+  ${tier(188,112,16,66,'s1','#fff3dc')}${rose(66,188,1)}${rose(254,188,1)}
+  <text x="160" y="253" text-anchor="middle" font-family="Aref Ruqaa,serif" font-size="27" fill="#fff3dc">أمي الغالية</text>
+  ${tier(130,72,11,58,'s2','#fffaf2')}${rose(100,196,.8)}${rose(220,196,.8)}${candle(125,1)}${candle(160,2)}${candle(195,3)}</svg>`;
+}
+
+function cake(){
+  let lit=3;
+  const next=btn('افتحي رسالتي',letter);next.hidden=true;
+  const note=h('p',{textContent:'تمنّي أمنية، ثم المسي كل شمعة لتطفئيها'});
+  const stage=h('div',{innerHTML:cakeSVG()});stage.style.width='100%';
+  stage.querySelectorAll('.candle').forEach(c=>{
+    const blow=()=>{if(c.classList.contains('out'))return;c.classList.add('out');if(--lit)return;confetti();next.hidden=false;note.textContent='آمين، ربي يحقق كل أمانيكِ'};
+    c.onclick=blow;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();blow()}};
+  });
+  show(title('كل عام وأنتِ بخير يا أمي'),note,stage,next);
+}
+
+function letter(){
+  const lines=LETTER.map((t,i)=>{const p=h('p',{textContent:t});p.style.animationDelay=i*.8+'s';return p});
+  show(h('article',{className:'letter'},...lines),btn('وهناك المزيد',memories));
+}
+
+function memories(){
+  const cards=[['🌷','حنانك'],['🤲','دعواتك'],['☀️','فرحتك']].map(([icon,word],i)=>{
+    const art=PHOTOS[i]?h('img',{src:PHOTOS[i],alt:word}):h('i',{textContent:icon});
+    const f=h('figure',{className:'snap'},art,h('figcaption',{textContent:word}));
+    f.style.setProperty('--r',[-8,6,-3][i]+'deg');
+    let start=null,x=0,y=0;
+    f.onpointerdown=e=>{start=[e.clientX-x,e.clientY-y];f.setPointerCapture(e.pointerId)};
+    f.onpointermove=e=>{if(!start)return;x=e.clientX-start[0];y=e.clientY-start[1];f.style.setProperty('--x',x+'px');f.style.setProperty('--y',y+'px')};
+    f.onpointerup=f.onpointercancel=()=>start=null;
+    return f;
+  });
+  show(title('أحبك كثيرا يا أمي ❤️'),h('div',{className:'pile'},...cards),h('p',{textContent:'29 ديسمبر 2026'}),btn('من البداية',lock,'btn ghost'));
+  confetti();
+}
+lock();
+</script>
+</body>
+</html>
